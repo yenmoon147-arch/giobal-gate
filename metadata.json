@@ -1,0 +1,6 @@
+{
+  "name": "Tổng Đài Taxi Xanh Bình Sơn – Quảng Ngãi | Hotline 0345 555 801",
+  "description": "Tổng đài Taxi Xanh Bình Sơn – Quảng Ngãi (Sỹ Moon). Phục vụ Taxi 4 chỗ – 7 chỗ, xe ghép Quảng Ngãi – Đà Nẵng, đưa đón sân bay Chu Lai – Đà Nẵng, du lịch, bệnh viện và lái hộ ô tô 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
